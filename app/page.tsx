@@ -112,7 +112,7 @@ function FeaturedReleaseSection({ release }: { release: Release | null }) {
         <div style={{ flex: "1 1 0", minWidth: "min(100%, 280px)", display: "flex", flexDirection: "column", gap: "16px" }}>
           <h2
             style={{
-              fontSize: "clamp(3rem, 6vw, 5rem)",
+              fontSize: "clamp(2rem, 4vw, 3rem)",
               fontWeight: 900,
               textTransform: "uppercase",
               lineHeight: 1.0,
